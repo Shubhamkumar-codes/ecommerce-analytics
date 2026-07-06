@@ -1,7 +1,7 @@
 # 🛒 E-Commerce Customer Segmentation & Sales Intelligence
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shubhamkumar-codes/ecommerce-analytics/blob/main/E_Commerce_Analytics.ipynb)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-analytics-shubham.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ecommerce-analytics-sk.streamlit.app)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
 Turns line-item transaction data from an online merchandise store (calendar year
@@ -9,7 +9,7 @@ Turns line-item transaction data from an online merchandise store (calendar year
 how well the store retains each monthly cohort, whether coupons actually lift
 transaction value, and which products and months drive revenue.
 
-**👉 Live interactive dashboard:** https://ecommerce-analytics-shubham.streamlit.app
+**👉 Live interactive dashboard:** https://ecommerce-analytics-sk.streamlit.app
 **👉 Full analysis notebook:** [`E_Commerce_Analytics.ipynb`](E_Commerce_Analytics.ipynb) (one-click *Open in Colab* above)
 
 ---
